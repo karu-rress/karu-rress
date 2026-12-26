@@ -19,7 +19,7 @@ A student interested in how advancements in computer science & engineering trans
 
 **Activity Details**
 - Grade in CAU: Total 114 credits, GPA 4.27 / 4.50 (97.70 / 100), Class rank 18 / 300
-- Grade in SKKU: Total 70 credits, GPA 4.50 / 4.50 (100.00 / 100)
+- Grade in SKKU: Total 88 credits, GPA 4.50 / 4.50 (100.00 / 100)
 - GGHS Time Table (GTT), GGHS Todo (GTD) on Microsoft Store (2021-2022)
 - GDSC (GDGoC) New-Year Hackathon (2024/01)
 - PTITxCAU Joint Hackathon 2nd Prize (2024/05)
